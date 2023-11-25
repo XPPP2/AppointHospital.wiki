@@ -32,10 +32,15 @@ Fill in your information then register, and go back to login.
 Click "Make Appointment" on upper left conner, go to the appointment page:
 <img width="1439" alt="截屏2023-11-25 15 12 37" src="https://github.com/XPPP2/AppointHospital/assets/117538004/bfc099bd-bdd8-408a-8a3f-cf92da69f124">
 
+Fill in the information, then select department and doctor and date:
+<img width="504" alt="截屏2023-11-25 16 48 45" src="https://github.com/XPPP2/AppointHospital/assets/117538004/b6f7c742-ad80-4485-b24b-3126b295da76">
 
+If there are seats available, you will see the time period:
+<img width="764" alt="截屏2023-11-25 16 49 32" src="https://github.com/XPPP2/AppointHospital/assets/117538004/9d3b5ffa-163b-4cd3-863b-fb1768baf286">
+Then Click Appoint to make your appointment.
 
 ### Check Information
-
+After login, you can click your name on upper right conner to access your personal page:
 
 ***
 
@@ -53,10 +58,15 @@ Then, you will come to the login page:
 Use your Manager account to login, then there will be your homepage:
 <img width="1440" alt="截屏2023-11-25 15 15 33" src="https://github.com/XPPP2/AppointHospital/assets/117538004/58a79fbb-9b1c-4ab0-990d-933c96a986e8">
 
-
 ### Manage Account
+In the Manager page, you will be able to see the Member User account and manage the accounts.
+Click "Account" on the sidebar:
 
 ### Manage Appointment
+In the Manager page, you will be able to see the appointments and manage the appointments.
+Click "Appointment" on the sidebar:
 
 ### Manage Doctor
+In the Manager page, you will be able to see the doctor information and manage their information.
+Click "Doctor" on the sidebar:
 
