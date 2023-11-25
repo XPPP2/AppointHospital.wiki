@@ -45,7 +45,7 @@ Manager User share the same home page with Normal user, but they should login in
 
 ### Login
 Click the **second button** at right upper conner, then go to the sign in page:
-<img width="1440" alt="截屏2023-11-25 15 09 33" src="https://github.com/XPPP2/AppointHospital/assets/117538004/9924e152-bb15-4204-b38b-b941b24936e3">
+<img width="1440" alt="截屏2023-11-25 15 07 03" src="https://github.com/XPPP2/AppointHospital/assets/117538004/ead35b28-3477-4e73-bdeb-33d55dddbe6b">
 
 Then, you will come to the login page:
 <img width="1440" alt="截屏2023-11-25 15 14 42" src="https://github.com/XPPP2/AppointHospital/assets/117538004/f48f8830-b602-4118-830d-b1e94277e9cd">
