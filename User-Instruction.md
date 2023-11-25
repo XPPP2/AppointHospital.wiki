@@ -10,7 +10,12 @@ To use the application, you need to download it, or using version control in IDE
 
 # Use Instruction
 ## Normal User:
+When firstly enter the WebApp, it will be the homepage:
+<img width="1440" alt="截屏2023-11-25 15 07 03" src="https://github.com/XPPP2/AppointHospital/assets/117538004/ead35b28-3477-4e73-bdeb-33d55dddbe6b">
+
 ### Make Appointment
+
+
 
 ### Check Information
 
