@@ -60,13 +60,26 @@ Use your Manager account to login, then there will be your homepage:
 
 ### Manage Account
 In the Manager page, you will be able to see the Member User account and manage the accounts.
-Click "Account" on the sidebar:
+<br>Click "Account" on the sidebar:
+<img width="1439" alt="截屏2023-11-28 15 04 30" src="https://github.com/XPPP2/AppointHospital/assets/117538004/ccfd6add-8dff-4712-b0d8-3fe0dd149da3">
+Then you will go to the Account Manage page.
+<br>You can search by name and you can delete account.
 
 ### Manage Appointment
 In the Manager page, you will be able to see the appointments and manage the appointments.
-Click "Appointment" on the sidebar:
+<br>Click "Appointment" on the sidebar:
+
+
 
 ### Manage Doctor
-In the Manager page, you will be able to see the doctor information and manage their information.
-Click "Doctor" on the sidebar:
+In the Manager page, you will be able to see the doctor and department information and manage their information.
+<br>Click "Department" on the sidebar:
+<img width="1436" alt="截屏2023-11-28 15 06 43" src="https://github.com/XPPP2/AppointHospital/assets/117538004/dedc7062-6ce8-4c69-9f33-e6d49a26d7ea">
+Here is the departments.
+<br>You can delete, search or modify, add new department:
+<img width="669" alt="截屏2023-11-28 15 07 37" src="https://github.com/XPPP2/AppointHospital/assets/117538004/3df1c597-53e1-4330-9eb2-09282f200161">
+
+<br>Click "Doctor" on the sidebar:
+
+
 
